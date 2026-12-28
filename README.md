@@ -1,9 +1,9 @@
 # File Integrity Monitoring System (FIMS)
 
-Project Overview
+Project Overview:
 The File Integrity Monitoring System (FIMS) is a cybersecurity mini-project developed using PowerShell. It uses the SHA-256 cryptographic hashing algorithm to monitor file integrity and detect unauthorised modifications or deletions.
 
-Objectives
+Objectives:
 Monitor file integrity.
 Generate SHA-256 hash values.
 Maintain baseline hash values.
